@@ -83,7 +83,7 @@ Add the server to your Claude Desktop configuration file:
   "mcpServers": {
     "sf-express": {
       "command": "node",
-      "args": ["/path/to/sf-express-mcp-server/dist/index.js"],
+      "args": ["/path/to/sf-express-mcp/dist/index.js"],
       "env": {
         "SF_EXPRESS_PARTNER_ID": "your_partner_id",
         "SF_EXPRESS_REQUEST_ID": "your_request_id", 
