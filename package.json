@@ -23,12 +23,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/100kgforest/sf-express-mcp.git"
+    "url": "https://github.com/100kgforest/sf-express-mcp-server.git"
   },
   "bugs": {
-    "url": "https://github.com/100kgforest/sf-express-mcp/issues"
+    "url": "https://github.com/100kgforest/sf-express-mcp-server/issues"
   },
-  "homepage": "https://github.com/100kgforest/sf-express-mcp#readme",
+  "homepage": "https://github.com/100kgforest/sf-express-mcp-server#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^0.4.0",
     "axios": "^1.6.0",
