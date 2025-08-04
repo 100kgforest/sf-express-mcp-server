@@ -31,7 +31,7 @@ This MCP server connects to the following SF Express API categories:
 
 1. Clone or download this project:
 ```bash
-git clone https://github.com/Chalice-io/sf-express-mcp.git
+git clone https://github.com/100kgforest/sf-express-mcp.git
 cd sf-express-mcp
 ```
 
