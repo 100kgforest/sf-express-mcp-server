@@ -32,7 +32,7 @@ This MCP server connects to the following SF Express API categories:
 1. Clone or download this project:
 ```bash
 git clone https://github.com/100kgforest/sf-express-mcp-server.git
-cd sf-express-mcp
+cd sf-express-mcp-server
 ```
 
 2. Install dependencies:
