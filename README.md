@@ -98,7 +98,7 @@ Add the server to your Claude Desktop configuration file:
 
 You can also run the server using npx (after publishing to npm):
 ```bash
-npx sf-express-mcp-server
+npx sf-express-mcp
 ```
 
 ## Available Tools
