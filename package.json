@@ -23,12 +23,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Chalice-io/sf-express-mcp.git"
+    "url": "https://github.com/100kgforest/sf-express-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/Chalice-io/sf-express-mcp/issues"
+    "url": "https://github.com/100kgforest/sf-express-mcp/issues"
   },
-  "homepage": "https://github.com/Chalice-io/sf-express-mcp#readme",
+  "homepage": "https://github.com/100kgforest/sf-express-mcp#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^0.4.0",
     "axios": "^1.6.0",
